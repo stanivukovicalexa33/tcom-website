@@ -1,0 +1,16 @@
+# Cloudflare Pages: zaglavlja odgovora (Faza 8, odluka 110). Na github.io se ne primenjuju.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+
+# Fajlovi sa heš oznakom u imenu se nikad ne menjaju: keš godinu dana.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/og/*
+  Cache-Control: public, max-age=604800
+
+/img/*
+  Cache-Control: public, max-age=604800

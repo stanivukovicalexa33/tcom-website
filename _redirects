@@ -1,0 +1,11 @@
+# Stare adrese → nove (301). Odluka 13, docs/02-struktura.md, odeljak 5.
+# ?lang= (stari izbor jezika) obrađuje functions/_middleware.ts.
+/index.php       /              301
+/vss-ord.php     /vss-ord/      301
+/vss-oms.php     /vss-oms/      301
+/vss-mis.php     /vss-mis/      301
+/vss-mis         /vss-mis/      301
+/greact.php      /greact/       301
+/etc-system.php  /etc-system/   301
+/about.php       /o-nama/       301
+/contact.php     /kontakt/      301
