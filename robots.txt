@@ -1,0 +1,5 @@
+# tcom.rs: sve stranice su otvorene za pretraživače, osim servisnih adresa (forme i AI asistent)
+User-agent: *
+Disallow: /api/
+
+Sitemap: https://tcom.rs/sitemap-index.xml

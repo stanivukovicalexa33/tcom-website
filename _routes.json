@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/api/*", "/", "/en/", "/index.php", "/vss-ord.php", "/vss-oms.php", "/vss-mis.php", "/vss-mis", "/greact.php", "/etc-system.php", "/about.php", "/contact.php"],
+  "exclude": []
+}
